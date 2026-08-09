@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkfrontend=self.webpackChunkfrontend||[]).push([[1824],{1824(e,n,r){r.d(n,{createEventModelingServices:()=>s.g});var s=r(1496);r(9313)}}]);

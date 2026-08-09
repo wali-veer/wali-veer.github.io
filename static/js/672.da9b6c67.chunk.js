@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkfrontend=self.webpackChunkfrontend||[]).push([[672],{672(e,n,r){r.d(n,{createCynefinServices:()=>s.t});var s=r(7355);r(9313)}}]);

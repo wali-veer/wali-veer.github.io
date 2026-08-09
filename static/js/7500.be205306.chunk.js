@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkfrontend=self.webpackChunkfrontend||[]).push([[7500],{7500(e,t,n){n.d(t,{diagram:()=>s});var r=n(2365),a=(n(6135),n(5813),n(8912),n(5959),n(8435),n(6531),n(4639),n(7269),n(9399),n(5140),n(288),n(7410),n(1505),n(1927),n(6189),n(3260),(0,n(9778).K)(e=>"".concat((0,r.tM)(e),"\n  .swimlane.cluster rect {\n    stroke: ").concat(e.clusterBorder,' !important;\n  }\n  [data-look="neo"].cluster rect {\n    filter: none;\n  }\n'),"getStyles")),s=(0,r.ur)({defaultLayout:"swimlane",styles:a})}}]);
+//# sourceMappingURL=7500.be205306.chunk.js.map
